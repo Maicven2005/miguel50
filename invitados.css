@@ -286,3 +286,8 @@ body.entry-active .mobile-dock{display:none}
 }
 @media(max-height:620px){.entry{justify-content:flex-start}.entry-stage{margin:auto auto 0}.entry-ticket{padding-top:15px;padding-bottom:20px}.entry-identity{margin:11px 0 14px}.entry-number{font-size:104px}.entry-top img{height:31px;width:21px}.entry-portrait{min-height:110px}.entry-portrait img{min-height:102px}.entry-foot{margin-top:12px}.entry h1{font-size:26px}}
 @media(prefers-reduced-motion:reduce){.entry-stage,.entry-halo{animation:none!important}.tilt-card{transform:none!important}.sparkles{display:none}.button,.cover-card{transition:none!important}}
+/* Final polish after reviewing the published page. */
+html:has(body.entry-active){overflow:hidden}
+.hero h1 .hero-name{line-height:.98}
+.portrait-card img{height:auto;width:100%}
+@media(max-width:640px){.hero h1 .hero-name{line-height:1}.portrait-card img{height:auto;aspect-ratio:4/4.35}}
