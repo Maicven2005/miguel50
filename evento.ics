@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Miguel 50//Invitacion//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:miguel50-20270109@invitacion
+DTSTAMP:20261224T180000Z
+DTSTART:20270109T230000Z
+SUMMARY:Celebración de los 50 años de Miguel
+LOCATION:Jr. Jirishanca y Urubamba A-230\, Amarilis\, Huánuco
+DESCRIPTION:Celebramos los 50 años de Miguel. Altura del Paradero 14\, a media cuadra.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#061b31">
+<meta name="robots" content="noindex,nofollow">
+<title>Generador de invitaciones · Miguel 50</title>
+<link rel="icon" href="assets/escudo.png">
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="cinematic.css">
+<link rel="stylesheet" href="generador.css">
+<script src="generador.js" defer></script>
+</head>
+<body class="generator-body">
+<header class="generator-header">
+  <div class="generator-header-inner"><a class="wordmark" href="generador.html"><img src="assets/escudo.png" alt="Sporting Cristal"><span>MIGUEL <em>50</em></span></a><a href="index.html" target="_blank" rel="noopener noreferrer" class="nav-link">Ver invitación general ↗</a></div>
+</header>
+<main class="generator-main">
+  <div class="generator-intro">
+    <p class="eyebrow dark-eyebrow"><span></span> PARA LA FAMILIA</p>
+    <h1>Invitaciones<br>personalizadas.</h1>
+    <p>Escribe un nombre y un mensaje especial. Comparte el enlace individual por WhatsApp.</p>
+  </div>
+  <div class="generator-layout">
+    <section class="generator-form" aria-labelledby="form-title">
+      <h2 id="form-title">Crear invitación</h2>
+      <form id="generatorForm">
+        <label for="name">Nombre del invitado o familia</label>
+        <input id="name" required maxlength="120" placeholder="Ej. Familia García" autocomplete="off">
+        <label for="message">Dedicatoria <span>(opcional)</span></label>
+        <textarea id="message" rows="5" maxlength="600" placeholder="Ej. Nos haría mucha ilusión compartir esta noche tan especial contigo."></textarea>
+        <p class="char-count"><span id="charCount">0</span>/600</p>
+        <details class="advanced" id="advanced">
+          <summary>Dirección de la página (URL)</summary>
+          <label for="baseUrl">Enlace público de la invitación</label>
+          <input id="baseUrl" type="url" placeholder="https://tuusuario.github.io/miguel50/">
+          <p>En GitHub Pages se detectará automáticamente. Si abriste este archivo en tu computadora, introduce la URL pública cuando la tengas.</p>
+        </details>
+        <button class="button blue-button" type="submit">Generar enlace <span>→</span></button>
+      </form>
+      <div id="result" hidden>
+        <div class="result-heading"><h3>Invitación lista</h3><span id="resultName"></span></div>
+        <label for="generatedLink">Enlace personalizado</label>
+        <div class="link-field"><input id="generatedLink" readonly aria-label="Enlace personalizado"><button class="copy-button" id="copyLink">Copiar</button></div>
+        <div class="result-actions">
+          <a id="whatsapp" class="button whatsapp-button" target="_blank" rel="noopener noreferrer">Compartir por WhatsApp <span>↗</span></a>
+          <a id="preview" class="button outline-button" target="_blank" rel="noopener noreferrer">Abrir invitación <span>↗</span></a>
+        </div>
+        <button id="reset" class="reset-button" type="button">+ Nueva invitación</button>
+      </div>
+      <p id="feedback" role="status" aria-live="polite"></p>
+      <p class="privacy-note">Los nombres y mensajes viajan en cada enlace; no se guardan en una base de datos. Comparte únicamente lo que pueda ver quien reciba el enlace.</p>
+    </section>
+    <aside class="preview-panel">
+      <p class="preview-title">Vista previa en vivo</p>
+      <div class="mini-invitation">
+        <div class="mini-ticket">
+          <div class="mini-top"><span>INVITACIÓN PERSONAL</span><img src="assets/escudo.png" alt=""></div>
+          <div class="mini-number metal-number">50</div>
+          <div class="mini-name">MIGUEL</div>
+          <p class="mini-years">1977 — 2027</p>
+          <div class="mini-line"></div>
+          <p class="mini-label">TU INVITACIÓN</p>
+          <p id="previewGuest">¡Estás invitado!</p>
+          <p class="mini-date">Sábado 9 de enero · 6:00 p. m.</p>
+          <div class="mini-button">Abrir mi invitación →</div>
+        </div>
+      </div>
+      <div class="message-preview"><p class="preview-title">Mensaje personalizado</p><p id="previewMessage">Hay momentos que se vuelven inolvidables cuando los compartimos con las personas que más queremos.</p></div>
+    </aside>
+  </div>
+</main>
+<footer class="generator-footer">MIGUEL · 50 AÑOS <span>09.01.2027 · HUÁNUCO</span></footer>
+</body>
+</html>

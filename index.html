@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061b31">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Celebremos los 50 años de Miguel. Sábado 9 de enero de 2027, Huánuco.">
+<meta property="og:title" content="Miguel · 50 años de historia">
+<meta property="og:description" content="Una noche para celebrar la vida, la familia, la amistad y la pasión por el fútbol.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/escudo.png">
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="cinematic.css">
+<title>Miguel 50 · Una vida de campeón</title>
+<script src="invitacion.js" defer></script>
+</head>
+<body>
+<div class="entry" id="entry">
+  <div class="entry-halo" aria-hidden="true"></div>
+  <div class="entry-floor" aria-hidden="true"></div>
+  <canvas class="sparkles" id="sparkles" aria-hidden="true"></canvas>
+  <div class="entry-stage"><div class="entry-ticket tilt-card" data-tilt="10">
+    <div class="entry-top"><span>INVITACIÓN ESPECIAL</span><img src="assets/escudo.png" alt="Sporting Cristal"></div>
+    <div class="entry-number metal-number" data-number="50" aria-hidden="true">50</div>
+    <div class="entry-name">MIGUEL</div>
+    <p class="entry-years">1977 — 2027</p>
+    <div class="perforation"></div>
+    <p class="tiny-label">Tu invitación</p>
+    <h1 id="entryGuest">¡Estás invitado!</h1>
+    <p class="entry-date">Sábado 9 de enero · 6:00 p. m.</p>
+    <button class="button gold-button" id="openInvite">Abrir mi invitación <span aria-hidden="true">→</span></button>
+  </div>
+  </div>
+  <p class="entry-foot">Una vida de campeón. Una noche para recordar.</p>
+</div>
+
+<main id="invitation" tabindex="-1">
+  <header class="hero" id="inicio">
+    <nav class="topbar" aria-label="Navegación">
+      <a href="#inicio" class="wordmark"><img src="assets/escudo.png" alt="Sporting Cristal"><span>MIGUEL <em>50</em></span></a>
+      <div class="nav-actions"><a href="#recuerdos" class="nav-link nav-gallery">Recuerdos</a><a href="#evento" class="nav-link">Ver detalles <span aria-hidden="true">↓</span></a></div>
+    </nav>
+    <div class="hero-content container">
+      <div class="hero-text">
+        <p class="eyebrow"><span></span> 1977 — 2027</p>
+        <h1><span class="hero-number metal-number" data-number="50">50</span><span class="hero-heading">AÑOS DE<br>HISTORIA.</span></h1>
+        <div class="hero-name">Miguel</div>
+        <p class="hero-lead">Una vida de campeón.<br>Una noche para celebrar contigo.</p>
+        <a class="button gold-button" href="#evento">El gran encuentro <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="portrait-wrap tilt-card" data-tilt="7">
+        <div class="portrait-outline"></div>
+        <div class="portrait-card">
+          <img src="assets/fotos/01.webp" alt="Retrato de Miguel" fetchpriority="high">
+          <div class="portrait-caption"><strong>MIGUEL</strong><span>50 AÑOS</span></div>
+        </div>
+        <div class="portrait-medallion"><span>★</span><b>50</b><small>AÑOS</small></div>
+      </div>
+    </div>
+    <div class="hero-stripe"><span>09 ENERO 2027</span><b>✦</b><span>6:00 P. M.</span><b>✦</b><span>AMARILIS · HUÁNUCO</span></div>
+  </header>
+
+  <section class="welcome section-light">
+    <div class="container welcome-layout">
+      <div>
+        <p class="eyebrow dark-eyebrow"><span></span> PARA TI</p>
+        <h2 id="guestName">¡Qué alegría contar contigo!</h2>
+      </div>
+      <div class="personal-message">
+        <p id="dedication">Hay momentos que se vuelven inolvidables cuando los compartimos con las personas que más queremos. Acompáñanos a celebrar los 50 años de Miguel, una vida de esfuerzo, enseñanzas, amistad y grandes recuerdos.</p>
+        <span class="signature">Con cariño, la familia de Miguel.</span>
+      </div>
+    </div>
+  </section>
+  
+  <section class="event-section" id="evento">
+    <div class="container event-layout">
+      <div class="event-intro">
+        <p class="eyebrow"><span></span> RESERVA LA FECHA</p>
+        <h2>El gran<br><i>encuentro.</i></h2>
+        <p>Nos reunimos para brindar por cinco décadas de vida y por todas las historias que aún quedan por vivir.</p>
+        <div class="countdown" id="countdown" role="timer" aria-label="Cuenta regresiva para el cumpleaños">
+          <div><strong id="days">--</strong><span>DÍAS</span></div>
+          <div><strong id="hours">--</strong><span>HORAS</span></div>
+          <div><strong id="minutes">--</strong><span>MIN</span></div>
+          <div><strong id="seconds">--</strong><span>SEG</span></div>
+        </div>
+        <p class="countdown-note" id="countdownNote">Cuenta regresiva para la celebración</p>
+      </div>
+      <div class="details-ticket tilt-card" data-tilt="5">
+        <div class="ticket-heading"><span>CELEBRACIÓN</span><img src="assets/escudo.png" alt=""></div>
+        <div class="ticket-date"><span>SÁBADO</span><strong>09</strong><div>ENERO<br>2027</div></div>
+        <div class="ticket-divider"></div>
+        <div class="detail-row"><div class="detail-icon" aria-hidden="true">◷</div><div><small>HORA</small><strong>6:00 p. m.</strong></div></div>
+        <div class="detail-row"><div class="detail-icon" aria-hidden="true">⌖</div><div><small>LUGAR</small><strong>Jr. Jirishanca y Urubamba A-230</strong><p>Amarilis, Huánuco<br>Altura del Paradero 14, a media cuadra.</p></div></div>
+        <div class="ticket-actions">
+          <a class="button blue-button" href="https://www.google.com/maps/search/?api=1&amp;query=Jr.%20Jirishanca%20y%20Urubamba%20A-230%2C%20Amarilis%2C%20Hu%C3%A1nuco%2C%20Per%C3%BA" target="_blank" rel="noopener noreferrer">Cómo llegar <span aria-hidden="true">↗</span></a>
+          <a class="button outline-button" href="evento.ics" download="Cumpleanos-Miguel.ics">Agregar al calendario <span aria-hidden="true">+</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="jersey-section" aria-labelledby="jerseyTitle">
+    <div class="container jersey-layout">
+      <div class="jersey-copy">
+        <p class="eyebrow"><span></span> Su pasión por el fútbol</p>
+        <h2 id="jerseyTitle">El dorsal<br><em>de una vida.</em></h2>
+        <p>50 años de esfuerzo, de raíces y de momentos que se celebran con el mejor equipo: la familia y los amigos.</p>
+      </div>
+      <div class="jersey-stage">
+        <div class="jersey-ring" aria-hidden="true"></div>
+        <div class="jersey-card tilt-card" id="jerseyCard" data-tilt="14">
+          <img src="assets/jersey.webp" alt="Camiseta conmemorativa celeste con el nombre Miguel y dorsal 50" loading="lazy">
+        </div>
+        <div class="jersey-plinth" aria-hidden="true"></div>
+        <div class="jersey-controls" aria-label="Inclinar camiseta">
+          <button class="icon-button" id="jerseyLeft" aria-label="Inclinar a la izquierda">‹</button>
+          <button class="jersey-reset" id="jerseyReset">Vista central</button>
+          <button class="icon-button" id="jerseyRight" aria-label="Inclinar a la derecha">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="story section-light" id="recuerdos">
+    <div class="container">
+      <div class="story-heading">
+        <p class="eyebrow dark-eyebrow"><span></span> EL ÁLBUM DE MIGUEL</p>
+        <h2>Una vida<br>en imágenes.</h2>
+        <p>Los caminos recorridos, las tradiciones de nuestra tierra, la pasión por el fútbol y, sobre todo, las personas que hacen que todo valga la pena.</p>
+      </div>
+      <div class="coverflow" id="coverflow" aria-label="Carrusel de recuerdos">
+        <div class="coverflow-stage" id="coverflowStage"></div>
+        <div class="coverflow-controls">
+          <button id="coverPrev" class="icon-button" aria-label="Recuerdo anterior">‹</button>
+          <div aria-live="polite"><strong id="coverCaption"></strong><small id="coverCount"></small></div>
+          <button id="coverNext" class="icon-button" aria-label="Siguiente recuerdo">›</button>
+        </div>
+      </div>
+      <details class="album-details" id="albumDetails">
+      <summary>Ver todas las fotografías <span>+</span></summary>
+      <div class="gallery-feature">
+        <button class="photo featured-photo" data-photo="9" aria-label="Ampliar foto de fútbol"><img src="assets/fotos/09.webp" alt="Miguel junto a un compañero y un trofeo de fútbol" loading="lazy"><span class="photo-label">La pasión por el fútbol <b>↗</b></span></button>
+        <div class="feature-quote"><span>“</span><p>Las mejores victorias no siempre se cuentan en goles, sino en recuerdos compartidos.</p><span class="quote-detail">50 años de vida</span></div>
+        <button class="photo featured-photo family-photo" data-photo="5" aria-label="Ampliar foto familiar"><img src="assets/fotos/05.webp" alt="Fotografía de una celebración familiar" loading="lazy"><span class="photo-label">El verdadero equipo <b>↗</b></span></button>
+      </div>
+      <div class="gallery-grid" id="gallery">
+        <button class="photo" data-photo="10" aria-label="Ampliar foto de juventud"><img src="assets/fotos/10.webp" alt="Recuerdo de juventud" loading="lazy"><span class="photo-label">Los primeros caminos <b>↗</b></span></button>
+        <button class="photo" data-photo="4" aria-label="Ampliar foto de trabajo"><img src="assets/fotos/04.webp" alt="Miguel en un espacio de trabajo" loading="lazy"><span class="photo-label">La vocación <b>↗</b></span></button>
+        <button class="photo" data-photo="8" aria-label="Ampliar foto de tradición"><img src="assets/fotos/08.webp" alt="Dos personas con trajes tradicionales" loading="lazy"><span class="photo-label">Nuestras raíces <b>↗</b></span></button>
+        <button class="photo" data-photo="11" aria-label="Ampliar foto en el campo"><img src="assets/fotos/11.webp" alt="Miguel a caballo en un paisaje de montaña" loading="lazy"><span class="photo-label">Nuevos caminos <b>↗</b></span></button>
+        <button class="photo" data-photo="12" aria-label="Ampliar recuerdo de paseo"><img src="assets/fotos/12.webp" alt="Recuerdo de un paseo al aire libre" loading="lazy"><span class="photo-label">Compartir el camino <b>↗</b></span></button>
+        <button class="photo" data-photo="13" aria-label="Ampliar recuerdo al aire libre"><img src="assets/fotos/13.webp" alt="Grupo reunido al aire libre" loading="lazy"><span class="photo-label">Momentos juntos <b>↗</b></span></button>
+        <button class="photo" data-photo="3" aria-label="Ampliar foto de danza tradicional"><img src="assets/fotos/03.webp" alt="Danzante de una festividad tradicional" loading="lazy"><span class="photo-label">Tradición viva <b>↗</b></span></button>
+        <button class="photo" data-photo="2" aria-label="Ampliar foto de Miguel"><img src="assets/fotos/02.webp" alt="Miguel en un edificio con arcos" loading="lazy"><span class="photo-label">Historias de vida <b>↗</b></span></button>
+        <button class="photo" data-photo="6" aria-label="Ampliar foto de Año Nuevo"><img src="assets/fotos/06.webp" alt="Celebración de Año Nuevo" loading="lazy"><span class="photo-label">Celebrar juntos <b>↗</b></span></button>
+        <button class="photo" data-photo="7" aria-label="Ampliar foto de Año Nuevo de Miguel"><img src="assets/fotos/07.webp" alt="Miguel en una celebración de Año Nuevo" loading="lazy"><span class="photo-label">Por nuevos comienzos <b>↗</b></span></button>
+        <button class="photo" data-photo="14" aria-label="Ampliar foto de reunión"><img src="assets/fotos/14.webp" alt="Personas compartiendo una comida" loading="lazy"><span class="photo-label">Una mesa compartida <b>↗</b></span></button>
+        <button class="photo" data-photo="15" aria-label="Ampliar foto con amigos"><img src="assets/fotos/15.webp" alt="Grupo posando durante una reunión" loading="lazy"><span class="photo-label">La amistad <b>↗</b></span></button>
+        <button class="photo portrait-gallery" data-photo="1" aria-label="Ampliar retrato de Miguel"><img src="assets/fotos/01.webp" alt="Retrato de Miguel con traje" loading="lazy"><span class="photo-label">Miguel <b>↗</b></span></button>
+      </div>
+      <p class="gallery-help">Toca cualquier fotografía para verla a pantalla completa.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="closing">
+    <div class="container closing-inner">
+      <img src="assets/escudo.png" alt="Sporting Cristal" loading="lazy">
+      <span class="closing-age metal-number" data-number="50">50</span>
+      <p class="eyebrow">UNA NOCHE INOLVIDABLE</p>
+      <h2>¡Te esperamos!</h2>
+      <p>El mejor regalo será tu presencia.</p>
+      <a href="#evento" class="button gold-button">Ver detalles del encuentro <span aria-hidden="true">↑</span></a>
+      <div class="footer-line">MIGUEL · 50 AÑOS <span>09.01.2027 · HUÁNUCO</span></div>
+    </div>
+  </footer>
+</main>
+<dialog id="lightbox" class="lightbox">
+  <div class="lightbox-top"><p id="lightboxCaption"></p><button id="closePhoto" class="icon-button" aria-label="Cerrar fotografía">×</button></div>
+  <div class="lightbox-body"><button id="prevPhoto" class="icon-button" aria-label="Foto anterior">‹</button><img id="largePhoto" alt=""><button id="nextPhoto" class="icon-button" aria-label="Foto siguiente">›</button></div>
+  <p class="lightbox-count" id="lightboxCount"></p>
+</dialog>
+<noscript><style>.entry{display:none!important}.coverflow{display:none}.album-details>summary{display:none}.album-details:not([open])>:not(summary){display:block}</style></noscript>
+</body>
+</html>
