@@ -87,7 +87,7 @@
     b.append(img);b.addEventListener("click",()=>{if(i===coverIndex)openPhoto(i);else{coverIndex=i;renderCover();}});stage.append(b);return b;
   });
   function renderCover(){
-    const spacing=stage.clientWidth<430?70:stage.clientWidth<700?120:175;
+    const spacing=stage.clientWidth<430?Math.round(stage.clientWidth*.31):stage.clientWidth<700?140:175;
     cards.forEach((card,i)=>{
       let d=(i-coverIndex+count)%count;if(d>count/2)d-=count;
       const abs=Math.abs(d),visible=abs<=2;

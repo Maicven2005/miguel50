@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#061b31">
+<meta name="theme-color" content="#061524">
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Celebremos los 50 años de Miguel. Sábado 9 de enero de 2027, Huánuco.">
 <meta property="og:title" content="Miguel · 50 años de historia">
@@ -12,25 +12,32 @@
 <link rel="icon" href="assets/escudo.png">
 <link rel="stylesheet" href="estilos.css">
 <link rel="stylesheet" href="cinematic.css">
+<link rel="stylesheet" href="invitados.css?v=3">
 <title>Miguel 50 · Una vida de campeón</title>
-<script src="invitacion.js" defer></script>
+<script src="invitacion.js?v=3" defer></script>
 </head>
 <body>
 <div class="entry" id="entry">
   <div class="entry-halo" aria-hidden="true"></div>
   <div class="entry-floor" aria-hidden="true"></div>
   <canvas class="sparkles" id="sparkles" aria-hidden="true"></canvas>
-  <div class="entry-stage"><div class="entry-ticket tilt-card" data-tilt="10">
-    <div class="entry-top"><span>INVITACIÓN ESPECIAL</span><img src="assets/escudo.png" alt="Sporting Cristal"></div>
-    <div class="entry-number metal-number" data-number="50" aria-hidden="true">50</div>
-    <div class="entry-name">MIGUEL</div>
-    <p class="entry-years">1977 — 2027</p>
-    <div class="perforation"></div>
-    <p class="tiny-label">Tu invitación</p>
-    <h1 id="entryGuest">¡Estás invitado!</h1>
-    <p class="entry-date">Sábado 9 de enero · 6:00 p. m.</p>
-    <button class="button gold-button" id="openInvite">Abrir mi invitación <span aria-hidden="true">→</span></button>
-  </div>
+  <div class="entry-stage">
+    <div class="entry-ticket tilt-card" data-tilt="6">
+      <div class="entry-top"><img src="assets/escudo.png" alt="Sporting Cristal"><span>INVITACIÓN PERSONAL</span></div>
+      <div class="entry-identity">
+        <div class="entry-age">
+          <div class="entry-number metal-number" aria-hidden="true">50</div>
+          <div class="entry-name">Miguel</div>
+          <p class="entry-years">1977 — 2027</p>
+        </div>
+        <div class="entry-portrait"><img src="assets/fotos/01.webp" alt="Miguel" width="437" height="567"></div>
+      </div>
+      <div class="perforation"></div>
+      <p class="tiny-label">Con mucho cariño, para ti</p>
+      <h1 id="entryGuest">¡Estás invitado!</h1>
+      <p class="entry-date">Sábado 9 de enero de 2027 · 6:00 p. m.<br><span>Amarilis, Huánuco</span></p>
+      <button class="button gold-button" id="openInvite">Abrir mi invitación <span aria-hidden="true">→</span></button>
+    </div>
   </div>
   <p class="entry-foot">Una vida de campeón. Una noche para recordar.</p>
 </div>
@@ -43,28 +50,31 @@
     </nav>
     <div class="hero-content container">
       <div class="hero-text">
-        <p class="eyebrow"><span></span> 1977 — 2027</p>
-        <h1><span class="hero-number metal-number" data-number="50">50</span><span class="hero-heading">AÑOS DE<br>HISTORIA.</span></h1>
-        <div class="hero-name">Miguel</div>
-        <p class="hero-lead">Una vida de campeón.<br>Una noche para celebrar contigo.</p>
-        <a class="button gold-button" href="#evento">El gran encuentro <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="portrait-wrap tilt-card" data-tilt="7">
-        <div class="portrait-outline"></div>
-        <div class="portrait-card">
-          <img src="assets/fotos/01.webp" alt="Retrato de Miguel" fetchpriority="high">
-          <div class="portrait-caption"><strong>MIGUEL</strong><span>50 AÑOS</span></div>
+        <div class="hero-identity">
+          <p class="eyebrow"><span></span> 1977 — 2027</p>
+          <h1><span class="hero-name">Miguel</span><span class="hero-title">50 años de historia.</span></h1>
         </div>
-        <div class="portrait-medallion"><span>★</span><b>50</b><small>AÑOS</small></div>
+        <div class="hero-message">
+          <p class="hero-lead">Una vida de campeón.<br>Una noche para celebrar contigo.</p>
+          <div class="hero-information"><span><b>09</b> <strong>ENERO<br>2027</strong></span><i></i><span><strong>SÁBADO<br><em>6:00 p. m.</em></strong></span></div>
+          <a class="button gold-button" href="#evento">Descubre la celebración <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="portrait-wrap tilt-card" data-tilt="5">
+        <div class="portrait-outline" aria-hidden="true"></div>
+        <div class="portrait-card">
+          <img src="assets/fotos/01.webp" alt="Retrato de Miguel" fetchpriority="high" width="437" height="567">
+          <div class="portrait-caption"><span>UNA VIDA DE PASIÓN</span><strong>1977 — 2027</strong></div>
+        </div>
+        <div class="portrait-medallion" aria-hidden="true"><b>50</b><small>AÑOS</small></div>
       </div>
     </div>
-    <div class="hero-stripe"><span>09 ENERO 2027</span><b>✦</b><span>6:00 P. M.</span><b>✦</b><span>AMARILIS · HUÁNUCO</span></div>
   </header>
 
   <section class="welcome section-light">
     <div class="container welcome-layout">
       <div>
-        <p class="eyebrow dark-eyebrow"><span></span> PARA TI</p>
+        <p class="eyebrow dark-eyebrow"><span></span> Nos alegrará verte</p>
         <h2 id="guestName">¡Qué alegría contar contigo!</h2>
       </div>
       <div class="personal-message">
@@ -73,20 +83,20 @@
       </div>
     </div>
   </section>
-  
+
   <section class="event-section" id="evento">
     <div class="container event-layout">
       <div class="event-intro">
-        <p class="eyebrow"><span></span> RESERVA LA FECHA</p>
-        <h2>El gran<br><i>encuentro.</i></h2>
-        <p>Nos reunimos para brindar por cinco décadas de vida y por todas las historias que aún quedan por vivir.</p>
+        <p class="eyebrow"><span></span> Sábado 9 de enero</p>
+        <h2>El gran <i>encuentro.</i></h2>
+
         <div class="countdown" id="countdown" role="timer" aria-label="Cuenta regresiva para el cumpleaños">
-          <div><strong id="days">--</strong><span>DÍAS</span></div>
-          <div><strong id="hours">--</strong><span>HORAS</span></div>
-          <div><strong id="minutes">--</strong><span>MIN</span></div>
-          <div><strong id="seconds">--</strong><span>SEG</span></div>
+          <div><strong id="days">--</strong><span>Días</span></div>
+          <div><strong id="hours">--</strong><span>Horas</span></div>
+          <div><strong id="minutes">--</strong><span>Min</span></div>
+          <div><strong id="seconds">--</strong><span>Seg</span></div>
         </div>
-        <p class="countdown-note" id="countdownNote">Cuenta regresiva para la celebración</p>
+        <p class="countdown-note" id="countdownNote">El gran día se acerca</p>
       </div>
       <div class="details-ticket tilt-card" data-tilt="5">
         <div class="ticket-heading"><span>CELEBRACIÓN</span><img src="assets/escudo.png" alt=""></div>
@@ -101,32 +111,11 @@
       </div>
     </div>
   </section>
-  
-  <section class="jersey-section" aria-labelledby="jerseyTitle">
-    <div class="container jersey-layout">
-      <div class="jersey-copy">
-        <p class="eyebrow"><span></span> Su pasión por el fútbol</p>
-        <h2 id="jerseyTitle">El dorsal<br><em>de una vida.</em></h2>
-        <p>50 años de esfuerzo, de raíces y de momentos que se celebran con el mejor equipo: la familia y los amigos.</p>
-      </div>
-      <div class="jersey-stage">
-        <div class="jersey-ring" aria-hidden="true"></div>
-        <div class="jersey-card tilt-card" id="jerseyCard" data-tilt="14">
-          <img src="assets/jersey.webp" alt="Camiseta conmemorativa celeste con el nombre Miguel y dorsal 50" loading="lazy">
-        </div>
-        <div class="jersey-plinth" aria-hidden="true"></div>
-        <div class="jersey-controls" aria-label="Inclinar camiseta">
-          <button class="icon-button" id="jerseyLeft" aria-label="Inclinar a la izquierda">‹</button>
-          <button class="jersey-reset" id="jerseyReset">Vista central</button>
-          <button class="icon-button" id="jerseyRight" aria-label="Inclinar a la derecha">›</button>
-        </div>
-      </div>
-    </div>
-  </section>
+
   <section class="story section-light" id="recuerdos">
     <div class="container">
       <div class="story-heading">
-        <p class="eyebrow dark-eyebrow"><span></span> EL ÁLBUM DE MIGUEL</p>
+        <p class="eyebrow dark-eyebrow"><span></span> Su historia</p>
         <h2>Una vida<br>en imágenes.</h2>
         <p>Los caminos recorridos, las tradiciones de nuestra tierra, la pasión por el fútbol y, sobre todo, las personas que hacen que todo valga la pena.</p>
       </div>
@@ -137,6 +126,7 @@
           <div aria-live="polite"><strong id="coverCaption"></strong><small id="coverCount"></small></div>
           <button id="coverNext" class="icon-button" aria-label="Siguiente recuerdo">›</button>
         </div>
+        <p class="coverflow-tip">Desliza para explorar · toca para ampliar</p>
       </div>
       <details class="album-details" id="albumDetails">
       <summary>Ver todas las fotografías <span>+</span></summary>
@@ -165,6 +155,28 @@
     </div>
   </section>
 
+  <section class="jersey-section" aria-labelledby="jerseyTitle">
+    <div class="container jersey-layout">
+      <div class="jersey-copy">
+        <p class="eyebrow"><span></span> Su pasión por el fútbol</p>
+        <h2 id="jerseyTitle">El dorsal<br><em>de una vida.</em></h2>
+        <p>50 años de esfuerzo, de raíces y de momentos que se celebran con el mejor equipo: la familia y los amigos.</p>
+      </div>
+      <div class="jersey-stage">
+        <div class="jersey-ring" aria-hidden="true"></div>
+        <div class="jersey-card tilt-card" id="jerseyCard" data-tilt="14">
+          <img src="assets/jersey.webp" alt="Camiseta conmemorativa celeste con el nombre Miguel y dorsal 50" loading="lazy">
+        </div>
+        <div class="jersey-plinth" aria-hidden="true"></div>
+        <div class="jersey-controls" aria-label="Inclinar camiseta">
+          <button class="icon-button" id="jerseyLeft" aria-label="Inclinar a la izquierda">‹</button>
+          <button class="jersey-reset" id="jerseyReset">Vista central</button>
+          <button class="icon-button" id="jerseyRight" aria-label="Inclinar a la derecha">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <footer class="closing">
     <div class="container closing-inner">
       <img src="assets/escudo.png" alt="Sporting Cristal" loading="lazy">
@@ -176,6 +188,12 @@
       <div class="footer-line">MIGUEL · 50 AÑOS <span>09.01.2027 · HUÁNUCO</span></div>
     </div>
   </footer>
+  <nav class="mobile-dock" aria-label="Accesos rápidos">
+    <a href="#inicio"><span class="dock-icon" aria-hidden="true">⌂</span><span>Inicio</span></a>
+    <a href="#recuerdos"><span class="dock-icon" aria-hidden="true">▧</span><span>Recuerdos</span></a>
+    <a href="#evento" class="dock-event"><span class="dock-icon" aria-hidden="true">◷</span><span>Evento</span></a>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Jr.%20Jirishanca%20y%20Urubamba%20A-230%2C%20Amarilis%2C%20Hu%C3%A1nuco%2C%20Per%C3%BA" target="_blank" rel="noopener noreferrer"><span class="dock-icon" aria-hidden="true">⌖</span><span>Ubicación</span></a>
+  </nav>
 </main>
 <dialog id="lightbox" class="lightbox">
   <div class="lightbox-top"><p id="lightboxCaption"></p><button id="closePhoto" class="icon-button" aria-label="Cerrar fotografía">×</button></div>
