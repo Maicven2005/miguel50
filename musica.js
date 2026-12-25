@@ -5,10 +5,10 @@
   const status = document.getElementById("musicStatus");
   const opener = document.getElementById("openInvite");
   const source = audio?.dataset.src?.trim();
-  // No audio file is bundled. Keep every music control hidden until a source is configured.
+  // Keep the music controls hidden if no audio source has been configured.
   if (!source || !button || !status || !opener) return;
   const volume = .35;
-  const track = "Quiero vivir en los valles, de Leo Dan";
+  const track = audio.dataset.track || "Música de fondo";
   let desired = false;
   let unavailable = false;
   let attempt = 0;

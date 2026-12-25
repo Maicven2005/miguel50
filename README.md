@@ -33,8 +33,6 @@ Abre `generador.html` o `index.html` en tu navegador. Para pruebas más fiables,
 - Botones con relieve visual y respuesta táctil, diseño adaptable y reducción de movimiento según la preferencia del dispositivo.
 - Sin bibliotecas externas, base de datos ni servidor de aplicaciones. El generador anterior sigue usando enlaces con los parámetros `invitado` y `dedicatoria`.
 
-## Música de fondo (opcional)
-El reproductor está preparado para «Quiero vivir en los valles», de Leo Dan. No incluye ninguna grabación musical todavía.
-1. Añade una copia de audio autorizada para su publicación en la ruta `assets/musica/quiero-vivir-en-los-valles.mp3`.
-2. En `index.html`, establece el atributo `data-src` del elemento `backgroundMusic` a esa ruta y publica los cambios. Mientras esté vacío, el control permanece oculto, sin peticiones de audio.
-3. La música empezará con el gesto de abrir la invitación, se repetirá y se podrá pausar desde el botón flotante. Si el navegador impide la reproducción automática, el botón permite iniciarla manualmente. El volumen se ajusta al 35 % cuando el navegador permite controlar el volumen programáticamente; en dispositivos que no lo permiten, rige el volumen del sistema. Conviene preparar el archivo con un nivel de audio moderado.
+## Música de fondo
+La grabación de «Yo creo en Jesucristo», de Silvana Rodríguez, fue aportada por el organizador. La versión optimizada para dispositivos móviles se encuentra en `assets/musica/yo-creo-en-jesucristo.mp3`. La música arranca al tocar «Abrir mi invitación», entra progresivamente, se repite y tiene un botón flotante para pausarla o reanudarla.
+El volumen se ajusta al 35 % cuando el navegador permite controlar el volumen de audio programáticamente; otros dispositivos usan el volumen del sistema. Si el navegador bloquea el inicio, se puede tocar el control de música.
