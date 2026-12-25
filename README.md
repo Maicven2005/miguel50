@@ -35,4 +35,4 @@ Abre `generador.html` o `index.html` en tu navegador. Para pruebas más fiables,
 
 ## Música de fondo
 La grabación de «Yo creo en Jesucristo», de Silvana Rodríguez, fue aportada por el organizador. La versión optimizada para dispositivos móviles se encuentra en `assets/musica/yo-creo-en-jesucristo.mp3`. La música arranca al tocar «Abrir mi invitación», entra progresivamente, se repite y tiene un botón flotante para pausarla o reanudarla.
-El volumen se ajusta al 35 % cuando el navegador permite controlar el volumen de audio programáticamente; otros dispositivos usan el volumen del sistema. Si el navegador bloquea el inicio, se puede tocar el control de música.
+La grabación está atenuada en 8 dB para que acompañe la invitación sin dominarla. El volumen se ajusta al 35 % cuando el navegador permite controlar el volumen de audio programáticamente; otros dispositivos usan el volumen del sistema. Si el navegador bloquea el inicio, se puede tocar el control de música.
